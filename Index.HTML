@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElektroHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+            <h2>Elektro<span>Hub</span></h2>
+        </div>
+
+        <div class="sidebar-menu">
+            <p class="menu-title">HOVEDMENY</p>
+
+            <a href="#" class="nav-link active" data-page="dashboard">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="ai">
+                <i class="fa-solid fa-robot"></i>
+                <span>AI-assistent</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="tools">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <span>Verktøyguiden</span>
+            </a>
+
+            <p class="menu-title">KOMMUNIKASJON</p>
+
+            <a href="#" class="nav-link" data-page="chat">
+                <i class="fa-solid fa-comments"></i>
+                <span>Chat</span>
+            </a>
+
+            <p class="menu-title">ARBEID</p>
+
+            <a href="#" class="nav-link" data-page="time">
+                <i class="fa-solid fa-clock"></i>
+                <span>Timeregistrering</span>
+            </a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-link" data-page="settings">
+                <i class="fa-solid fa-gear"></i>
+                <span>Innstillinger</span>
+            </a>
+
+            <div class="user-profile">
+                <div class="user-avatar">OL</div>
+                <div class="user-info">
+                    <h4>Ola Larsen</h4>
+                    <p>Elektriker</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="page-heading">
+                <h1>Dashboard</h1>
+                <p>Velkommen tilbake! Her har du oversikten din.</p>
+            </div>
+        </header>
+
+        <section class="page active" id="dashboard">
+
+            <div class="welcome-card">
+                <div>
+                    <p class="welcome-label">ELEKTROHUB ASSISTENT</p>
+                    <h2>Hva trenger du hjelp med i dag?</h2>
+                    <p>Spør AI-assistenten om elektriske problemer, verktøy og fagkunnskap.</p>
+                    <button class="primary-button" data-goto="ai">
+                        Åpne AI-assistent
+                    </button>
+                </div>
+                <div class="welcome-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p>Timer denne uken</p>
+                    <h2>32,5 t</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Registrerte timer</p>
+                    <h2>128 t</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Uleste meldinger</p>
+                    <h2>2</h2>
+                </div>
+            </div>
+
+            <div class="section-header">
+                <h2>Hurtigtilgang</h2>
+                <p>Verktøyene du trenger i hverdagen.</p>
+            </div>
+
+            <div class="quick-grid">
+                <div class="quick-card" data-goto="ai">
+                    <i class="fa-solid fa-robot"></i>
+                    <h3>AI-assistent</h3>
+                    <p>Få hjelp med faglige spørsmål.</p>
+                </div>
+
+                <div class="quick-card" data-goto="tools">
+                    <i class="fa-solid fa-toolbox"></i>
+                    <h3>Verktøy</h3>
+                    <p>Lær om elektrikerverktøy.</p>
+                </div>
+
+                <div class="quick-card" data-goto="chat">
+                    <i class="fa-solid fa-users"></i>
+                    <h3>Kollegaer</h3>
+                    <p>Snakk med andre elektrikere.</p>
+                </div>
+
+                <div class="quick-card" data-goto="time">
+                    <i class="fa-solid fa-stopwatch"></i>
+                    <h3>Stemplingsur</h3>
+                    <p>Registrer arbeidstimene dine.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- AI ASSISTENT -->
+
+        <section class="page" id="ai">
+
+            <div class="section-header">
+                <h2>AI-assistent</h2>
+                <p>Din digitale fagassistent for elektro.</p>
+            </div>
+
+            <div class="ai-container">
+
+                <div class="ai-welcome">
+                    <div class="ai-logo">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <h2>Hei! Hva kan jeg hjelpe deg med?</h2>
+
+                    <p>
+                        Still spørsmål om elektro, feilsøking,
+                        verktøy, forskrifter og installasjoner.
+                    </p>
+                </div>
+
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>Feilsøking</span>
+                        <p>Få hjelp med elektriske feil.</p>
+                    </button>
+
+                    <button class="suggestion-card">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <span>Verktøy</span>
+                        <p>Lær hvordan verktøy brukes.</p>
+                    </button>
+
+                    <button class="suggestion-card">
+                        <i class="fa-solid fa-book"></i>
+                        <span>Fagkunnskap</span>
+                        <p>Spør om elektro og regelverk.</p>
+                    </button>
+
+                </div>
+
+                <div class="ai-chat-area" id="ai-messages">
+
+                    <div class="ai-message">
+                        <div class="ai-message-icon">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+
+                        <p>
+                            Jeg er klar til å hjelpe deg!
+                            Hva lurer du på?
+                        </p>
+                    </div>
+
+                </div>
+
+                <form class="ai-input-area" id="ai-form">
+
+                    <input
+                        type="text"
+                        id="ai-input"
+                        placeholder="Skriv spørsmålet ditt her..."
+                        autocomplete="off"
+                    >
+
+                    <button type="submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                </form>
+
+                <p class="ai-disclaimer">
+                    AI-svar må kontrolleres mot gjeldende
+                    forskrifter og faglige sikkerhetskrav.
+                    Arbeid på elektriske anlegg skal utføres
+                    av kvalifisert personell.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- VERKTØYGUIDE -->
+
+        <section class="page" id="tools">
+
+            <div class="section-header">
+                <h2>Verktøyguiden</h2>
+                <p>Lær mer om verktøyene elektrikere bruker.</p>
+            </div>
+
+            <div class="tools-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    placeholder="Søk etter verktøy..."
+                >
+            </div>
+
+            <div class="tools-grid">
+
+                <div class="tool-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1581147036324-c17ac41dfa6c?w=600"
+                        alt="Multimeter"
+                    >
+
+                    <div class="tool-info">
+                        <span class="tool-category">
+                            Måleinstrument
+                        </span>
+
+                        <h3>Multimeter</h3>
+
+                        <p>
+                            Brukes til å måle blant annet spenning,
+                            strøm og resistans.
+                        </p>
+
+                        <button class="secondary-button">
+                            Les mer
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <div class="tool-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=600"
+                        alt="Elektrikerverktøy"
+                    >
+
+                    <div class="tool-info">
+                        <span class="tool-category">
+                            Håndverktøy
+                        </span>
+
+                        <h3>Avmantlingstang</h3>
+
+                        <p>
+                            Brukes til å fjerne isolasjonen
+                            rundt elektriske ledere.
+                        </p>
+
+                        <button class="secondary-button">
+                            Les mer
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <div class="tool-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600"
+                        alt="Elektrisk drill"
+                    >
+
+                    <div class="tool-info">
+                        <span class="tool-category">
+                            Elektroverktøy
+                        </span>
+
+                        <h3>Elektrisk drill</h3>
+
+                        <p>
+                            Brukes til boring og montering
+                            ved elektriske installasjoner.
+                        </p>
+
+                        <button class="secondary-button">
+                            Les mer
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <div class="tool-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=600"
+                        alt="Laseravstandsmåler"
+                    >
+
+                    <div class="tool-info">
+                        <span class="tool-category">
+                            Måleverktøy
+                        </span>
+
+                        <h3>Laseravstandsmåler</h3>
+
+                        <p>
+                            Brukes til å måle avstander
+                            med laser.
+                        </p>
+
+                        <button class="secondary-button">
+                            Les mer
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAT -->
+
+        <section class="page" id="chat">
+
+            <div class="section-header">
+                <h2>Kollegachat</h2>
+                <p>Hold kontakten med kollegaene dine.</p>
+            </div>
+
+            <div class="chat-container">
+
+                <div class="chat-sidebar">
+
+                    <button class="new-chat-button">
+                        <i class="fa-solid fa-plus"></i>
+                        Ny samtale
+                    </button>
+
+                    <h4>PRIVATE SAMTALER</h4>
+
+                    <div class="chat-contact active">
+                        <div class="user-avatar">MK</div>
+
+                        <div>
+                            <h4>Martin Kristoffersen</h4>
+                            <p>Supert, da gjør vi det!</p>
+                        </div>
+                    </div>
+
+                    <h4>GRUPPECHATER</h4>
+
+                    <div class="chat-contact">
+                        <div class="group-avatar">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <div>
+                            <h4>Elektro Team</h4>
+                            <p>Noen som har tid?</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="chat-main">
+
+                    <div class="chat-header">
+                        <div class="user-avatar">MK</div>
+
+                        <div>
+                            <h3>Martin Kristoffersen</h3>
+                            <p>Privat samtale</p>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages">
+
+                        <div class="message received">
+                            Hei! Er du ferdig på prosjektet?
+                            <span>09:15</span>
+                        </div>
+
+                        <div class="message sent">
+                            Ja, ble ferdig nå nettopp!
+                            <span>09:17</span>
+                        </div>
+
+                    </div>
+
+                    <form class="chat-input">
+                        <input
+                            type="text"
+                            placeholder="Skriv en melding..."
+                        >
+
+                        <button type="submit">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TIMEREGISTRERING -->
+
+        <section class="page" id="time">
+
+            <div class="section-header">
+                <h2>Timeregistrering</h2>
+                <p>Hold oversikt over arbeidstiden din.</p>
+            </div>
+
+            <div class="time-container">
+
+                <div class="clock-card">
+
+                    <p>DIN ARBEIDSDAG</p>
+
+                    <h1 id="current-time">00:00:00</h1>
+
+                    <p id="current-date">
+                        Mandag 1. januar
+                    </p>
+
+                    <div class="clock-status">
+                        <span class="status-dot"></span>
+                        <span>Ikke stemplet inn</span>
+                    </div>
+
+                    <button class="clock-button">
+                        <i class="fa-solid fa-play"></i>
+                        Stemple inn
+                    </button>
+
+                    <p class="clock-info">
+                        Husk å stemple ut når arbeidsdagen er ferdig.
+                    </p>
+
+                </div>
+
+
+                <div class="hours-card">
+
+                    <h3>Arbeidstimer</h3>
+
+                    <div class="hours-stat">
+                        <p>Denne uken</p>
+                        <h2>32,5 timer</h2>
+                    </div>
+
+                    <div class="hours-stat">
+                        <p>Denne måneden</p>
+                        <h2>128 timer</h2>
+                    </div>
+
+                    <div class="hours-stat">
+                        <p>Totalt</p>
+                        <h2>845 timer</h2>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="section-header">
+                <h2>Arbeidshistorikk</h2>
+                <p>Dine siste registrerte arbeidsdager.</p>
+            </div>
+
+            <div class="history-card">
+
+                <div class="history-row">
+                    <div>
+                        <h4>Mandag</h4>
+                        <p>08:00 – 16:00</p>
+                    </div>
+
+                    <span>7,5 timer</span>
+                </div>
+
+                <div class="history-row">
+                    <div>
+                        <h4>Tirsdag</h4>
+                        <p>07:30 – 15:30</p>
+                    </div>
+
+                    <span>7,5 timer</span>
+                </div>
+
+                <div class="history-row">
+                    <div>
+                        <h4>Onsdag</h4>
+                        <p>08:00 – 16:00</p>
+                    </div>
+
+                    <span>7,5 timer</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INNSTILLINGER -->
+
+        <section class="page" id="settings">
+
+            <div class="section-header">
+                <h2>Innstillinger</h2>
+                <p>Administrer profilen og appen din.</p>
+            </div>
+
+            <div class="settings-card">
+                <h3>Brukerprofil</h3>
+                <p>Ola Larsen</p>
+                <p>Elektriker</p>
+            </div>
+
+            <div class="settings-card">
+                <h3>Appinnstillinger</h3>
+                <p>Her kommer flere innstillinger.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
